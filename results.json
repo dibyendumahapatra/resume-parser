@@ -1,0 +1,124 @@
+[
+    {
+        "name": "Ashish Raj",
+        "score": 78.0,
+        "details": {
+            "name": "Ashish Raj",
+            "matching_skills": [
+                "C++",
+                "Python",
+                "Data Structures",
+                "Algorithms",
+                "AWS",
+                "CI/CD",
+                "GitHub",
+                "Docker",
+                "Kubernetes",
+                "Jenkins",
+                "Ansible"
+            ],
+            "missing_important_skills": [
+                "Object‑oriented design principles"
+            ],
+            "experience_met": true,
+            "overall_match_percentage": 78,
+            "verdict": "Strong technical fit with solid DevOps and programming background; only minor gap in explicit OOP design experience."
+        }
+    },
+    {
+        "name": "Abhay Pratap Singh",
+        "score": 70.0,
+        "details": {
+            "candidate_name": "Abhay Pratap Singh",
+            "matching_skills": [
+                "C++",
+                "Data Structure and Algorithm",
+                "SQL",
+                "Git",
+                "GitHub",
+                "ReactJS",
+                "JavaScript"
+            ],
+            "missing_important_skills": [
+                "Object-oriented design principles",
+                "AI tools for development productivity",
+                "Cloud platforms (AWS)",
+                "Open-source contributions",
+                "Debugging and troubleshooting",
+                "SDLC understanding",
+                "Strong problem-solving and analytical skills",
+                "Excellent communication skills"
+            ],
+            "experience_requirement_met": true,
+            "overall_match_percentage": 70,
+            "final_verdict": "Meets core requirements but lacks key OOP and broader technology experience; suitable for further consideration after skill development."
+        }
+    },
+    {
+        "name": "PRIYANSHU SINGH",
+        "score": 65.0,
+        "details": {
+            "candidate_name": "PRIYANSHU SINGH",
+            "matching_skills": [
+                "Java",
+                "C",
+                "SQL",
+                "MySQL",
+                "MongoDB",
+                "Git",
+                "GitHub",
+                "OOPs",
+                "RESTful APIs",
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "Redux Toolkit"
+            ],
+            "missing_important_skills": [
+                "Data structure implementation",
+                "Basic algorithm development",
+                "AI tools for development productivity",
+                "Cloud platforms (AWS)",
+                "Debugging and troubleshooting complex systems",
+                "Understanding of SDLC",
+                "Strong problem‑solving and analytical skills",
+                "Excellent written and verbal communication"
+            ],
+            "experience_requirement_met": true,
+            "overall_match_percentage": 65,
+            "final_verdict": "Candidate meets core language and OOP requirements and has relevant full‑stack projects, but lacks explicit data‑structures/algorithms, cloud/A.I. exposure, and some soft‑skill evidence, yielding a moderate overall fit."
+        }
+    },
+    {
+        "name": "Anshit Verma",
+        "score": 30.0,
+        "details": {
+            "candidate_name": "Anshit Verma",
+            "matching_skills": [
+                "C++",
+                "Python",
+                "mySql",
+                "Problem-solving",
+                "Adaptability",
+                "Teamwork",
+                "Critical Thinking",
+                "Machine Learning",
+                "Data Science"
+            ],
+            "missing_important_skills": [
+                "Data structure implementation",
+                "Basic algorithm development",
+                "Object‑oriented design principles",
+                "Bachelor’s degree in Computer Science/Engineering/Data Science/Information Systems",
+                "Cloud platform experience (AWS)",
+                "Version control systems",
+                "Debugging and troubleshooting",
+                "Understanding of SDLC",
+                "Professional technical internship or project experience"
+            ],
+            "experience_requirement_met": false,
+            "overall_match_percentage": 30,
+            "final_verdict": "The candidate lacks several core required skills and the necessary educational background, making them a poor fit for the Software Development Engineer I role at this time."
+        }
+    }
+]
