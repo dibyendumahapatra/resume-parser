@@ -1,7 +1,7 @@
 [project]
 name = "day5"
 version = "0.1.0"
-description = "Add your description here"
+description = "LLM-powered resume parser and job-description matcher built with Groq and Pydantic."
 readme = "README.md"
 authors = [
     { name = "Dibyendu Mahapatra", email = "dibyendumahapatra536@gmail.com" }
